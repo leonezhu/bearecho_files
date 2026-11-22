@@ -1,0 +1,215 @@
+{
+  "id": "efa6fc45-f575-4fac-ae71-f36bd5f7a843",
+  "title": "I can't quite parse the word...",
+  "content_type": "paragraph",
+  "content_text": "I can't quite parse the word order in “Why doesn't the loop's self-review match what I expected?” — why is the negative up front?\n[这句的语法顺序我不太理解——否定为什么在最前面？]\nWhy can't the negative just sit between the subject and the verb — why does English insist on flipping them?\n[为什么否定不能夹在主语和动词中间，英语一定要倒装？]\nHere I am, 31, more than a decade out of high school, finding high-school English grammar genuinely interesting — does that count as paying off some kind of technical debt?\n[31岁的我，高中毕业十多年，觉得高中语法很有意思——这算不算还技术债？]\nThe reason “technical debt” came to mind is that I'm not at a foreign company anymore — some colleagues my age speak fluent English, and I don't. It's a feeling that comes from comparison.\n[想到技术债是因为我不在外企了——同龄同事英语流利而我不行，这是对比出来的感受。]\nBut I also know comparison like this never leads anywhere — there's always another gap, always another “what if”.\n[但我也知道这样对比永远比不出结果——永远有差距，永远有如果。]\nWith stuff like this, is gradual build-up the only way? First you notice it, then you spot the difference, then you use it — that's how it sticks.\n[这种东西是不是只能日积月累？先看见，再发现不同，再去用——这样才记得牢。]\nI'm curious whether native speakers ever get confused by grammar rules like this, or whether they just absorb the setup without ever questioning it.\n[我好奇母语者会不会也被这种语法困惑，还是自然接受了设定从不质疑。]\nYou just pointed me to a theory, a hypothesis — touching an unfamiliar idea through one everyday trigger like that genuinely makes my day.\n[你指了个理论给我——从日常触点碰到陌生知识，真心觉得开心。]",
+  "created_at": "2026-11-22T23:57:44.537877Z",
+  "language_versions": {
+    "en": {
+      "tts_engine": "edge-tts",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "audio_url": "/audio/dev-user-001/efa6fc45-f575-4fac-ae71-f36bd5f7a843/efa6fc45-f575-4fac-ae71-f36bd5f7a843_en.wav",
+      "audio_rel_path": "/audio/20261122T235744Z_I_can_t_quite_parse_the_word__efa6fc45-f575-4fac-ae71-f36bd5f7a843_en.wav",
+      "sentences": [
+        {
+          "text": "I can't quite parse the word order in “Why doesn't the loop's self-review match what I expected?” — why is the negative up front?",
+          "start_time": 0.0,
+          "end_time": 7.512,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "这句的语法顺序我不太理解——否定为什么在最前面？",
+          "start_time": 0.0,
+          "end_time": 7.512,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "Why can't the negative just sit between the subject and the verb — why does English insist on flipping them?",
+          "start_time": 7.512,
+          "end_time": 13.68,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "为什么否定不能夹在主语和动词中间，英语一定要倒装？",
+          "start_time": 7.512,
+          "end_time": 13.68,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "Here I am, 31, more than a decade out of high school, finding high-school English grammar genuinely interesting — does that count as paying off some kind of technical debt?",
+          "start_time": 13.68,
+          "end_time": 24.528,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "31岁的我，高中毕业十多年，觉得高中语法很有意思——这算不算还技术债？",
+          "start_time": 13.68,
+          "end_time": 24.528,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "The reason “technical debt” came to mind is that I'm not at a foreign company anymore — some colleagues my age speak fluent English, and I don't. It's a feeling that comes from comparison.",
+          "start_time": 24.528,
+          "end_time": 34.872,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "想到技术债是因为我不在外企了——同龄同事英语流利而我不行，这是对比出来的感受。",
+          "start_time": 24.528,
+          "end_time": 34.872,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "But I also know comparison like this never leads anywhere — there's always another gap, always another “what if”.",
+          "start_time": 34.872,
+          "end_time": 42.288,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "但我也知道这样对比永远比不出结果——永远有差距，永远有如果。",
+          "start_time": 34.872,
+          "end_time": 42.288,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "With stuff like this, is gradual build-up the only way? First you notice it, then you spot the difference, then you use it — that's how it sticks.",
+          "start_time": 42.288,
+          "end_time": 51.455999999999996,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "这种东西是不是只能日积月累？",
+          "start_time": 42.288,
+          "end_time": 51.455999999999996,
+          "language": "zh"
+        },
+        {
+          "text": "先看见，再发现不同，再去用——这样才记得牢。",
+          "start_time": 42.288,
+          "end_time": 51.455999999999996,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "I'm curious whether native speakers ever get confused by grammar rules like this, or whether they just absorb the setup without ever questioning it.",
+          "start_time": 51.455999999999996,
+          "end_time": 60.023999999999994,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "我好奇母语者会不会也被这种语法困惑，还是自然接受了设定从不质疑。",
+          "start_time": 51.455999999999996,
+          "end_time": 60.023999999999994,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "You just pointed me to a theory, a hypothesis — touching an unfamiliar idea through one everyday trigger like that genuinely makes my day.",
+          "start_time": 60.023999999999994,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        },
+        {
+          "text": "你指了个理论给我——从日常触点碰到陌生知识，真心觉得开心。",
+          "start_time": 60.023999999999994,
+          "end_time": 69.52799999999999,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.52799999999999,
+          "end_time": 69.52799999999999,
+          "language": "en"
+        }
+      ]
+    }
+  }
+}
