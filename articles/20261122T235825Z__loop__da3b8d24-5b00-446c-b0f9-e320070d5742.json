@@ -1,0 +1,209 @@
+{
+  "id": "da3b8d24-5b00-446c-b0f9-e320070d5742",
+  "title": "我唔太明白「點解loop嘅自我審視同我預期嘅唔一樣？」...",
+  "content_type": "paragraph",
+  "content_text": "我唔太明白「點解loop嘅自我審視同我預期嘅唔一樣？」句頭點解會用負數「唔」？\n[I can't quite parse the word order in “Why doesn't the loop's self-review match what I expected?” — why is the negative up front?]\n點解負面詞唔可以放喺主語同動詞之間——點解英文一定要將佢哋調轉位置？\n[Why can't the negative just sit between the subject and the verb — why does English insist on flipping them?]\n我都三十一歲喇，畢業都超過十年，竟然覺得高中英文文法好有趣——咁算唔算係還咗一種技術負債呀？\n[Here I am, 31, more than a decade out of high school, finding high-school English grammar genuinely interesting — does that count as paying off some kind of technical debt?]\n我之所以會聯想到「技術債」，係因為我已經唔係喺外國公司做住嘢喇——同我年紀相若嘗同事英文都講得好利索，但我就唔係。呢種感覺就係比較之下產生出嚟嘅。\n[The reason “technical debt” came to mind is that I'm not at a foreign company anymore — some colleagues my age speak fluent English, and I don't. It's a feeling that comes from comparison.]\n不過我明嘢，咁樣比較根本冇出路——永遠都有另一個差距，永遠都有另一個「如果」。\n[But I also know comparison like this never leads anywhere — there's always another gap, always another “what if”.]\n處理咁類嘅嘢，係咪只有逐步建立先可行？首先要留意到，然後見到分別，最後用出嚟——咁樣先會真正印入腦。\n[With stuff like this, is gradual build-up the only way? First you notice it, then you spot the difference, then you use it — that's how it sticks.]\n我唔明native speaker有冇時會被呢啲語法規則搞到唔明，定係佢哋就係自然咁接受咗呢套邏輯，根本冇諗過要質疑佢。\n[I'm curious whether native speakers ever get confused by grammar rules like this, or whether they just absorb the setup without ever questioning it.]\n你嚟嚟住就將一個理論、一個假設指同我，透過一個咁普通嘅生活觸發點去接觸一個陌生嘅想法，真係令我今日心情好好。\n[You just pointed me to a theory, a hypothesis — touching an unfamiliar idea through one everyday trigger like that genuinely makes my day.]",
+  "created_at": "2026-11-22T23:58:25.843580Z",
+  "language_versions": {
+    "yue": {
+      "tts_engine": "edge-tts",
+      "voice": "zh-HK-WanLungNeural",
+      "audio_url": "/audio/dev-user-001/da3b8d24-5b00-446c-b0f9-e320070d5742/da3b8d24-5b00-446c-b0f9-e320070d5742_yue.wav",
+      "audio_rel_path": "/audio/20261122T235825Z__loop__da3b8d24-5b00-446c-b0f9-e320070d5742_yue.wav",
+      "sentences": [
+        {
+          "text": "我唔太明白「點解loop嘅自我審視同我預期嘅唔一樣？」句頭點解會用負數「唔」？",
+          "start_time": 0.0,
+          "end_time": 7.416,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "I can't quite parse the word order in “Why doesn't the loop's self-review match what I expected?” — why is the negative up front?",
+          "start_time": 0.0,
+          "end_time": 7.416,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "點解負面詞唔可以放喺主語同動詞之間——點解英文一定要將佢哋調轉位置？",
+          "start_time": 7.416,
+          "end_time": 14.496,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "Why can't the negative just sit between the subject and the verb — why does English insist on flipping them?",
+          "start_time": 7.416,
+          "end_time": 14.496,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "我都三十一歲喇，畢業都超過十年，竟然覺得高中英文文法好有趣——咁算唔算係還咗一種技術負債呀？",
+          "start_time": 14.496,
+          "end_time": 23.567999999999998,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "Here I am, 31, more than a decade out of high school, finding high-school English grammar genuinely interesting — does that count as paying off some kind of technical debt?",
+          "start_time": 14.496,
+          "end_time": 23.567999999999998,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "我之所以會聯想到「技術債」，係因為我已經唔係喺外國公司做住嘢喇——同我年紀相若嘗同事英文都講得好利索，但我就唔係。呢種感覺就係比較之下產生出嚟嘅。",
+          "start_time": 23.567999999999998,
+          "end_time": 38.064,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "The reason “technical debt” came to mind is that I'm not at a foreign company anymore — some colleagues my age speak fluent English, and I don't. It's a feeling that comes from comparison.",
+          "start_time": 23.567999999999998,
+          "end_time": 38.064,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "不過我明嘢，咁樣比較根本冇出路——永遠都有另一個差距，永遠都有另一個「如果」。",
+          "start_time": 38.064,
+          "end_time": 46.056,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "But I also know comparison like this never leads anywhere — there's always another gap, always another “what if”.",
+          "start_time": 38.064,
+          "end_time": 46.056,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "處理咁類嘅嘢，係咪只有逐步建立先可行？首先要留意到，然後見到分別，最後用出嚟——咁樣先會真正印入腦。",
+          "start_time": 46.056,
+          "end_time": 57.36,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "With stuff like this, is gradual build-up the only way? First you notice it, then you spot the difference, then you use it — that's how it sticks.",
+          "start_time": 46.056,
+          "end_time": 57.36,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "我唔明native speaker有冇時會被呢啲語法規則搞到唔明，定係佢哋就係自然咁接受咗呢套邏輯，根本冇諗過要質疑佢。",
+          "start_time": 57.36,
+          "end_time": 67.488,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "I'm curious whether native speakers ever get confused by grammar rules like this, or whether they just absorb the setup without ever questioning it.",
+          "start_time": 57.36,
+          "end_time": 67.488,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "你嚟嚟住就將一個理論、一個假設指同我，透過一個咁普通嘅生活觸發點去接觸一個陌生嘅想法，真係令我今日心情好好。",
+          "start_time": 67.488,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        },
+        {
+          "text": "You just pointed me to a theory, a hypothesis — touching an unfamiliar idea through one everyday trigger like that genuinely makes my day.",
+          "start_time": 67.488,
+          "end_time": 78.408,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 78.408,
+          "end_time": 78.408,
+          "language": "yue"
+        }
+      ]
+    }
+  }
+}
