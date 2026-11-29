@@ -1,0 +1,233 @@
+{
+  "id": "d42fae1a-70c0-4493-897b-2c2cf3c0a2f4",
+  "title": "I've been playing a Steam...",
+  "content_type": "paragraph",
+  "content_text": "I've been playing a Steam game since this afternoon — all the way to 9 p.m. Turns out my Mac can actually run it.\n[今天下午开始玩一个Steam游戏，一直玩到晚上9点。原来我的Mac居然跑得动。]\nTime really does fly when I'm gaming. When I have nothing to do and no urge to build anything, time just drags — but when I'm playing, it flies by.\n[玩游戏的时候时间真的飞快。没事干又不想构建什么的时候，时间就拖拖拉拉——一玩起来就飞逝而过。]\nWow, this solo dev is amazing! The gameplay feels really fresh, and I'm totally hooked already. The UI and everything look great.\n[哇，这个独立开发者真厉害！玩法很新颖，我已经完全上头了。UI什么的都很好看。]\nI feel like the Chinese name captures the game better. Maybe my English just isn't good enough or something, but \"Slotbound\" doesn't really do anything for me — it feels pretty bland.\n[我觉得中文名更能体现游戏特色。可能是英文理解不够，但Slotbound真没让我有什么感觉——挺平淡的。]\nHey, be honest with me. Does Gravity Messenger even count as a game at this stage?\n[喂，对我坦诚点。引力信使现阶段到底算不算一个游戏？]\nTechnically it counts, sure — but compared to that one, they're not even in the same league. It's night and day.\n[严格说算，好吧——但跟人家比，根本不在一个量级。天壤之别。]\nI played a couple more rounds this evening and stayed up past midnight. This game is such a time sink — one run to floor 100 takes hours.\n[今晚又玩了几把，熬到过了半夜。这游戏太烧时间了——一把打到100层要好几个小时。]",
+  "created_at": "2026-11-29T23:55:42.675831Z",
+  "language_versions": {
+    "en": {
+      "tts_engine": "edge-tts",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "audio_url": "/audio/dev-user-001/d42fae1a-70c0-4493-897b-2c2cf3c0a2f4/d42fae1a-70c0-4493-897b-2c2cf3c0a2f4_en.wav",
+      "audio_rel_path": "/audio/20261129T235542Z_I_ve_been_playing_a_Steam__d42fae1a-70c0-4493-897b-2c2cf3c0a2f4_en.wav",
+      "sentences": [
+        {
+          "text": "I've been playing a Steam game since this afternoon — all the way to 9 p.m. Turns out my Mac can actually run it.",
+          "start_time": 0.0,
+          "end_time": 6.528,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "今天下午开始玩一个Steam游戏，一直玩到晚上9点。",
+          "start_time": 0.0,
+          "end_time": 6.528,
+          "language": "zh"
+        },
+        {
+          "text": "原来我的Mac居然跑得动。",
+          "start_time": 0.0,
+          "end_time": 6.528,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "Time really does fly when I'm gaming. When I have nothing to do and no urge to build anything, time just drags — but when I'm playing, it flies by.",
+          "start_time": 6.528,
+          "end_time": 15.864,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "玩游戏的时候时间真的飞快。",
+          "start_time": 6.528,
+          "end_time": 15.864,
+          "language": "zh"
+        },
+        {
+          "text": "没事干又不想构建什么的时候，时间就拖拖拉拉——一玩起来就飞逝而过。",
+          "start_time": 6.528,
+          "end_time": 15.864,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "Wow, this solo dev is amazing! The gameplay feels really fresh, and I'm totally hooked already. The UI and everything look great.",
+          "start_time": 15.864,
+          "end_time": 24.552,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "哇，这个独立开发者真厉害！",
+          "start_time": 15.864,
+          "end_time": 24.552,
+          "language": "zh"
+        },
+        {
+          "text": "玩法很新颖，我已经完全上头了。",
+          "start_time": 15.864,
+          "end_time": 24.552,
+          "language": "zh"
+        },
+        {
+          "text": "UI什么的都很好看。",
+          "start_time": 15.864,
+          "end_time": 24.552,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "I feel like the Chinese name captures the game better. Maybe my English just isn't good enough or something, but \"Slotbound\" doesn't really do anything for me — it feels pretty bland.",
+          "start_time": 24.552,
+          "end_time": 35.28,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "我觉得中文名更能体现游戏特色。",
+          "start_time": 24.552,
+          "end_time": 35.28,
+          "language": "zh"
+        },
+        {
+          "text": "可能是英文理解不够，但Slotbound真没让我有什么感觉——挺平淡的。",
+          "start_time": 24.552,
+          "end_time": 35.28,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "Hey, be honest with me. Does Gravity Messenger even count as a game at this stage?",
+          "start_time": 35.28,
+          "end_time": 40.8,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "喂，对我坦诚点。",
+          "start_time": 35.28,
+          "end_time": 40.8,
+          "language": "zh"
+        },
+        {
+          "text": "引力信使现阶段到底算不算一个游戏？",
+          "start_time": 35.28,
+          "end_time": 40.8,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "Technically it counts, sure — but compared to that one, they're not even in the same league. It's night and day.",
+          "start_time": 40.8,
+          "end_time": 46.943999999999996,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "严格说算，好吧——但跟人家比，根本不在一个量级。",
+          "start_time": 40.8,
+          "end_time": 46.943999999999996,
+          "language": "zh"
+        },
+        {
+          "text": "天壤之别。",
+          "start_time": 40.8,
+          "end_time": 46.943999999999996,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "I played a couple more rounds this evening and stayed up past midnight. This game is such a time sink — one run to floor 100 takes hours.",
+          "start_time": 46.943999999999996,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        },
+        {
+          "text": "今晚又玩了几把，熬到过了半夜。",
+          "start_time": 46.943999999999996,
+          "end_time": 55.992,
+          "language": "zh"
+        },
+        {
+          "text": "这游戏太烧时间了——一把打到100层要好几个小时。",
+          "start_time": 46.943999999999996,
+          "end_time": 55.992,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 55.992,
+          "end_time": 55.992,
+          "language": "en"
+        }
+      ]
+    }
+  }
+}
