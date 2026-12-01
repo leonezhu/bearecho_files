@@ -1,0 +1,185 @@
+{
+  "id": "3dd249bf-2dfd-48bb-bd07-87e585b7d083",
+  "title": "自己搵啦——你回覆之前仲未睇過呀，係咪？",
+  "content_type": "paragraph",
+  "content_text": "自己搵啦——你回覆之前仲未睇過呀，係咪？\n[Go find it yourself — you didn't even look before replying, did you?]\n我又幾模糊咁唔清楚成個運作原理係點：我俾文字畀你，即係個代理，你將佢送俾LLM處理，然後再傳返文字出嚟。請教訓下我。\n[I'm a bit fuzzy again on how this works: I send text to you, the agent, you run it through an LLM, and text comes back. Teach me.]\n照我睇嚟，大型語言模型係用 Transformer 架構搵嚟嘅，核心其實係一個概率遊戲：文字被拆成 token，經矩陣計算去預測下一個 token，最後再轉返成文字。\n[The way I understand it, LLMs are built on the Transformer architecture — at the core it's a probability game: text gets tokenized, goes through matrix computations to predict the next token, then gets converted back into words.]\nAgent就系隻手同隻腳——佢會將工具描述以提示形式交給LLM，而LLM就係個腦。\n[The agent is the hands and feet — it hands the LLM the tool descriptions in prompt form, and the LLM is the brain.]\n我有點好奇：串流輸出點樣先確保前面嘅內容都係準確嘅？人類都可以轉頭去修改㗎。點解預測可以準確到成咁？真係覺得幾有魔術感㗎。\n[Here's what I'm curious about: how does streaming output keep everything before it accurate? Humans can go back and edit. And why can the prediction be that accurate? It feels almost magical.]\n我唔難理解嗰種簡單嘅「一句話搞掂」案例——但係用埋願景式編程嘅話，一句說話就夠產出成堆唔錯嘅輸出。當輸入咁少，同埋出嚟嘅嘢咁多，呢啲究竟係點運作㗎呢？\n[The simple one-liner case I can get — but with wish-style programming, one sentence produces a whole bunch of decent output. How does that work when the input is so small compared to what comes out?]\n所以我的看法係，大模型輸出其實就係對訓練資料嘅重新組合，上面仲疊咗一層概率。就好似一個百宝箱咁，佢幾有用，主要係睇用戶激活咗箱入面邊個角落。\n[So my take is that LLM output is just recombination of the training data with probabilities on top? Like a treasure chest — how useful it is mostly depends on which corner of the chest the user activates?]",
+  "created_at": "2026-12-01T23:53:22.011088Z",
+  "language_versions": {
+    "yue": {
+      "tts_engine": "edge-tts",
+      "voice": "zh-HK-WanLungNeural",
+      "audio_url": "/audio/dev-user-001/3dd249bf-2dfd-48bb-bd07-87e585b7d083/3dd249bf-2dfd-48bb-bd07-87e585b7d083_yue.wav",
+      "audio_rel_path": "/audio/20261201T235322Z___3dd249bf-2dfd-48bb-bd07-87e585b7d083_yue.wav",
+      "sentences": [
+        {
+          "text": "自己搵啦——你回覆之前仲未睇過呀，係咪？",
+          "start_time": 0.0,
+          "end_time": 4.584,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "Go find it yourself — you didn't even look before replying, did you?",
+          "start_time": 0.0,
+          "end_time": 4.584,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "我又幾模糊咁唔清楚成個運作原理係點：我俾文字畀你，即係個代理，你將佢送俾LLM處理，然後再傳返文字出嚟。請教訓下我。",
+          "start_time": 4.584,
+          "end_time": 17.28,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "I'm a bit fuzzy again on how this works: I send text to you, the agent, you run it through an LLM, and text comes back. Teach me.",
+          "start_time": 4.584,
+          "end_time": 17.28,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "照我睇嚟，大型語言模型係用 Transformer 架構搵嚟嘅，核心其實係一個概率遊戲：文字被拆成 token，經矩陣計算去預測下一個 token，最後再轉返成文字。",
+          "start_time": 17.28,
+          "end_time": 30.384,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "The way I understand it, LLMs are built on the Transformer architecture — at the core it's a probability game: text gets tokenized, goes through matrix computations to predict the next token, then gets converted back into words.",
+          "start_time": 17.28,
+          "end_time": 30.384,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "Agent就系隻手同隻腳——佢會將工具描述以提示形式交給LLM，而LLM就係個腦。",
+          "start_time": 30.384,
+          "end_time": 37.848,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "The agent is the hands and feet — it hands the LLM the tool descriptions in prompt form, and the LLM is the brain.",
+          "start_time": 30.384,
+          "end_time": 37.848,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "我有點好奇：串流輸出點樣先確保前面嘅內容都係準確嘅？人類都可以轉頭去修改㗎。點解預測可以準確到成咁？真係覺得幾有魔術感㗎。",
+          "start_time": 37.848,
+          "end_time": 52.896,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "Here's what I'm curious about: how does streaming output keep everything before it accurate? Humans can go back and edit. And why can the prediction be that accurate? It feels almost magical.",
+          "start_time": 37.848,
+          "end_time": 52.896,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "我唔難理解嗰種簡單嘅「一句話搞掂」案例——但係用埋願景式編程嘅話，一句說話就夠產出成堆唔錯嘅輸出。當輸入咁少，同埋出嚟嘅嘢咁多，呢啲究竟係點運作㗎呢？",
+          "start_time": 52.896,
+          "end_time": 68.16,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "The simple one-liner case I can get — but with wish-style programming, one sentence produces a whole bunch of decent output. How does that work when the input is so small compared to what comes out?",
+          "start_time": 52.896,
+          "end_time": 68.16,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "所以我的看法係，大模型輸出其實就係對訓練資料嘅重新組合，上面仲疊咗一層概率。就好似一個百宝箱咁，佢幾有用，主要係睇用戶激活咗箱入面邊個角落。",
+          "start_time": 68.16,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        },
+        {
+          "text": "So my take is that LLM output is just recombination of the training data with probabilities on top? Like a treasure chest — how useful it is mostly depends on which corner of the chest the user activates?",
+          "start_time": 68.16,
+          "end_time": 82.96799999999999,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 82.96799999999999,
+          "end_time": 82.96799999999999,
+          "language": "yue"
+        }
+      ]
+    }
+  }
+}
