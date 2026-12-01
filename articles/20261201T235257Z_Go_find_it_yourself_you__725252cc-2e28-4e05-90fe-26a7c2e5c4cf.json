@@ -1,0 +1,215 @@
+{
+  "id": "725252cc-2e28-4e05-90fe-26a7c2e5c4cf",
+  "title": "Go find it yourself — you...",
+  "content_type": "paragraph",
+  "content_text": "Go find it yourself — you didn't even look before replying, did you?\n[你自己去找一下啊，感情你看都没看就回复我。]\nI'm a bit fuzzy again on how this works: I send text to you, the agent, you run it through an LLM, and text comes back. Teach me.\n[我对这个过程的原理又有点不清晰，teach me。]\nThe way I understand it, LLMs are built on the Transformer architecture — at the core it's a probability game: text gets tokenized, goes through matrix computations to predict the next token, then gets converted back into words.\n[我理解的是llms现在用的是transformers框架，本质是个概率问题，token化后经过矩阵输出推理后的token，然后转成文字输出。]\nThe agent is the hands and feet — it hands the LLM the tool descriptions in prompt form, and the LLM is the brain.\n[agent是手脚，agent将相关工具的使用方式以prompt的形式给到llms，llms是大脑。]\nHere's what I'm curious about: how does streaming output keep everything before it accurate? Humans can go back and edit. And why can the prediction be that accurate? It feels almost magical.\n[这就是我好奇的地方：怎么保证流式输出前面的内容是准确的？毕竟人的输出是可以删改的。还有，为什么这个预测能预测得这么准？感觉有些神奇。]\nThe simple one-liner case I can get — but with wish-style programming, one sentence produces a whole bunch of decent output. How does that work when the input is so small compared to what comes out?\n[这种一句话的简单情况我还能理解，但现在许愿式编程，一句话就能产出很多质量还不错的内容，这又是如何实现的？毕竟相比产出，输入内容很少。]\nSo my take is that LLM output is just recombination of the training data with probabilities on top? Like a treasure chest — how useful it is mostly depends on which corner of the chest the user activates?\n[那我理解llms的产出都是在已有训练集上概率化后的排列组合？就像一个百宝箱，如何使用更多取决于使用的人激活宝箱中的哪个角落？]",
+  "created_at": "2026-12-01T23:52:58.002103Z",
+  "language_versions": {
+    "en": {
+      "tts_engine": "edge-tts",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "audio_url": "/audio/dev-user-001/725252cc-2e28-4e05-90fe-26a7c2e5c4cf/725252cc-2e28-4e05-90fe-26a7c2e5c4cf_en.wav",
+      "audio_rel_path": "/audio/20261201T235257Z_Go_find_it_yourself_you__725252cc-2e28-4e05-90fe-26a7c2e5c4cf_en.wav",
+      "sentences": [
+        {
+          "text": "Go find it yourself — you didn't even look before replying, did you?",
+          "start_time": 0.0,
+          "end_time": 3.816,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "你自己去找一下啊，感情你看都没看就回复我。",
+          "start_time": 0.0,
+          "end_time": 3.816,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "I'm a bit fuzzy again on how this works: I send text to you, the agent, you run it through an LLM, and text comes back. Teach me.",
+          "start_time": 3.816,
+          "end_time": 12.0,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "我对这个过程的原理又有点不清晰，teach me。",
+          "start_time": 3.816,
+          "end_time": 12.0,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "The way I understand it, LLMs are built on the Transformer architecture — at the core it's a probability game: text gets tokenized, goes through matrix computations to predict the next token, then gets converted back into words.",
+          "start_time": 12.0,
+          "end_time": 26.112000000000002,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "我理解的是llms现在用的是transformers框架，本质是个概率问题，token化后经过矩阵输出推理后的token，然后转成文字输出。",
+          "start_time": 12.0,
+          "end_time": 26.112000000000002,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "The agent is the hands and feet — it hands the LLM the tool descriptions in prompt form, and the LLM is the brain.",
+          "start_time": 26.112000000000002,
+          "end_time": 34.248000000000005,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "agent是手脚，agent将相关工具的使用方式以prompt的形式给到llms，llms是大脑。",
+          "start_time": 26.112000000000002,
+          "end_time": 34.248000000000005,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "Here's what I'm curious about: how does streaming output keep everything before it accurate? Humans can go back and edit. And why can the prediction be that accurate? It feels almost magical.",
+          "start_time": 34.248000000000005,
+          "end_time": 45.264,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "这就是我好奇的地方：怎么保证流式输出前面的内容是准确的？",
+          "start_time": 34.248000000000005,
+          "end_time": 45.264,
+          "language": "zh"
+        },
+        {
+          "text": "毕竟人的输出是可以删改的。",
+          "start_time": 34.248000000000005,
+          "end_time": 45.264,
+          "language": "zh"
+        },
+        {
+          "text": "还有，为什么这个预测能预测得这么准？",
+          "start_time": 34.248000000000005,
+          "end_time": 45.264,
+          "language": "zh"
+        },
+        {
+          "text": "感觉有些神奇。",
+          "start_time": 34.248000000000005,
+          "end_time": 45.264,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "The simple one-liner case I can get — but with wish-style programming, one sentence produces a whole bunch of decent output. How does that work when the input is so small compared to what comes out?",
+          "start_time": 45.264,
+          "end_time": 56.256,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "这种一句话的简单情况我还能理解，但现在许愿式编程，一句话就能产出很多质量还不错的内容，这又是如何实现的？",
+          "start_time": 45.264,
+          "end_time": 56.256,
+          "language": "zh"
+        },
+        {
+          "text": "毕竟相比产出，输入内容很少。",
+          "start_time": 45.264,
+          "end_time": 56.256,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "So my take is that LLM output is just recombination of the training data with probabilities on top? Like a treasure chest — how useful it is mostly depends on which corner of the chest the user activates?",
+          "start_time": 56.256,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        },
+        {
+          "text": "那我理解llms的产出都是在已有训练集上概率化后的排列组合？",
+          "start_time": 56.256,
+          "end_time": 69.696,
+          "language": "zh"
+        },
+        {
+          "text": "就像一个百宝箱，如何使用更多取决于使用的人激活宝箱中的哪个角落？",
+          "start_time": 56.256,
+          "end_time": 69.696,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 69.696,
+          "end_time": 69.696,
+          "language": "en"
+        }
+      ]
+    }
+  }
+}
