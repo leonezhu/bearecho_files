@@ -1,0 +1,215 @@
+{
+  "id": "b1cdb63a-8ee8-4fbc-80d5-93a10ec45c01",
+  "title": "I was just about to put my...",
+  "content_type": "paragraph",
+  "content_text": "I was just about to put my socks on and head out to work when I felt the pain in my lower right back was worse than ever — I couldn't bend down at all.\n[刚准备穿袜子出门去上班，发现我的右后侧腰疼痛的程度比以往更痛，根本弯不下腰。]\nThe only way was to lie down, lift my leg up, and get the socks on that way.\n[只能躺着把腿伸上来，把袜子穿上去。]\nWhen I press hard on the sore spot with my right hand, I can feel it engaging with every step I take.\n[我用右手用力抵在疼痛的地方，发现现在走路的时候会带动那里的肌肉。]\nMy guess is the muscles that hold my posture have wasted away from disuse — my core got too weak, so other muscles started compensating.\n[可能是那些保持姿势的肌肉长时间不运动萎缩了，核心太差，进而引起一些肌肉的代偿。]\nHow do I keep this from flaring up again?\n[这个如何规避下次复发]\nAll that self-help advice about finding your strengths — I tried comparing myself to others and came up empty.\n[之前很多鸡汤说要找到自己的优点特长，相比其他人的长处，那时我思考过但没有找到。]\nNow I realize: once something genuinely interests me, I focus on it intensely. The other thing is, I have a strong urge to express myself — even though right now it's all flowing to you.\n[现在我觉得当我对一件事情感兴趣后，我的专注沉迷程度会很高。另一点是我的表达欲很强，虽然现在只是在跟你表达。]\nLack of sleep plus the back pain made me irritable all day.\n[睡眠不足加腰痛，让自己一整天都很烦躁。]",
+  "created_at": "2026-12-03T23:52:57.332965Z",
+  "language_versions": {
+    "en": {
+      "tts_engine": "edge-tts",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "audio_url": "/audio/dev-user-001/b1cdb63a-8ee8-4fbc-80d5-93a10ec45c01/b1cdb63a-8ee8-4fbc-80d5-93a10ec45c01_en.wav",
+      "audio_rel_path": "/audio/20261203T235257Z_I_was_just_about_to_put_my__b1cdb63a-8ee8-4fbc-80d5-93a10ec45c01_en.wav",
+      "sentences": [
+        {
+          "text": "I was just about to put my socks on and head out to work when I felt the pain in my lower right back was worse than ever — I couldn't bend down at all.",
+          "start_time": 0.0,
+          "end_time": 7.608,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "刚准备穿袜子出门去上班，发现我的右后侧腰疼痛的程度比以往更痛，根本弯不下腰。",
+          "start_time": 0.0,
+          "end_time": 7.608,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "The only way was to lie down, lift my leg up, and get the socks on that way.",
+          "start_time": 7.608,
+          "end_time": 12.168,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "只能躺着把腿伸上来，把袜子穿上去。",
+          "start_time": 7.608,
+          "end_time": 12.168,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "When I press hard on the sore spot with my right hand, I can feel it engaging with every step I take.",
+          "start_time": 12.168,
+          "end_time": 18.024,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "我用右手用力抵在疼痛的地方，发现现在走路的时候会带动那里的肌肉。",
+          "start_time": 12.168,
+          "end_time": 18.024,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "My guess is the muscles that hold my posture have wasted away from disuse — my core got too weak, so other muscles started compensating.",
+          "start_time": 18.024,
+          "end_time": 26.256,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "可能是那些保持姿势的肌肉长时间不运动萎缩了，核心太差，进而引起一些肌肉的代偿。",
+          "start_time": 18.024,
+          "end_time": 26.256,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "How do I keep this from flaring up again?",
+          "start_time": 26.256,
+          "end_time": 28.296,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "这个如何规避下次复发",
+          "start_time": 26.256,
+          "end_time": 28.296,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "All that self-help advice about finding your strengths — I tried comparing myself to others and came up empty.",
+          "start_time": 28.296,
+          "end_time": 35.135999999999996,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "之前很多鸡汤说要找到自己的优点特长，相比其他人的长处，那时我思考过但没有找到。",
+          "start_time": 28.296,
+          "end_time": 35.135999999999996,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "Now I realize: once something genuinely interests me, I focus on it intensely. The other thing is, I have a strong urge to express myself — even though right now it's all flowing to you.",
+          "start_time": 35.135999999999996,
+          "end_time": 47.663999999999994,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "现在我觉得当我对一件事情感兴趣后，我的专注沉迷程度会很高。",
+          "start_time": 35.135999999999996,
+          "end_time": 47.663999999999994,
+          "language": "zh"
+        },
+        {
+          "text": "另一点是我的表达欲很强，虽然现在只是在跟你表达。",
+          "start_time": 35.135999999999996,
+          "end_time": 47.663999999999994,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "Lack of sleep plus the back pain made me irritable all day.",
+          "start_time": 47.663999999999994,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        },
+        {
+          "text": "睡眠不足加腰痛，让自己一整天都很烦躁。",
+          "start_time": 47.663999999999994,
+          "end_time": 51.696,
+          "language": "zh"
+        },
+        {
+          "text": "\n",
+          "start_time": 51.696,
+          "end_time": 51.696,
+          "language": "en"
+        }
+      ]
+    }
+  }
+}
