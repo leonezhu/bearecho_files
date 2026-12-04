@@ -1,0 +1,65 @@
+{
+  "id": "21c8bbfa-f342-4b66-9408-1aa554358914",
+  "title": "[I've been playing a Steam...",
+  "content_type": "paragraph",
+  "content_text": "[I've been playing a Steam game since this afternoon — all the way to 9 p.m. Turns out my Mac can actually run it.]\n我由下晝開始打機，一路打到夜晚九點——原來部 Mac 係玩得掂嘅。\n[Time really does fly when I'm gaming. When I have nothing to do and no urge to build anything, time just drags — but when I'm playing, it flies by.]\n打機嗰陣時間真係飛快。冇嘢做又唔想起啲乜嘢嗰陣，時間就拖拖拉拉——一打機就眨下眼過咗。",
+  "created_at": "2026-12-04T11:22:52.877629Z",
+  "language_versions": {
+    "yue": {
+      "tts_engine": "edge-tts",
+      "voice": "zh-HK-WanLungNeural",
+      "audio_url": "/audio/dev-user-001/21c8bbfa-f342-4b66-9408-1aa554358914/21c8bbfa-f342-4b66-9408-1aa554358914_yue.wav",
+      "audio_rel_path": "/audio/20261204T112252Z__I_ve_been_playing_a_Steam__21c8bbfa-f342-4b66-9408-1aa554358914_yue.wav",
+      "sentences": [
+        {
+          "text": "I've been playing a Steam game since this afternoon — all the way to 9 p.m. Turns out my Mac can actually run it.",
+          "start_time": 16.512,
+          "end_time": 16.512,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 16.512,
+          "end_time": 16.512,
+          "language": "yue"
+        },
+        {
+          "text": "我由下晝開始打機，一路打到夜晚九點——原來部 Mac 係玩得掂嘅。",
+          "start_time": 0.0,
+          "end_time": 6.384,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 16.512,
+          "end_time": 16.512,
+          "language": "yue"
+        },
+        {
+          "text": "Time really does fly when I'm gaming. When I have nothing to do and no urge to build anything, time just drags — but when I'm playing, it flies by.",
+          "start_time": 0.0,
+          "end_time": 6.384,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 16.512,
+          "end_time": 16.512,
+          "language": "yue"
+        },
+        {
+          "text": "打機嗰陣時間真係飛快。冇嘢做又唔想起啲乜嘢嗰陣，時間就拖拖拉拉——一打機就眨下眼過咗。",
+          "start_time": 6.384,
+          "end_time": 16.512,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 16.512,
+          "end_time": 16.512,
+          "language": "yue"
+        }
+      ]
+    }
+  }
+}
