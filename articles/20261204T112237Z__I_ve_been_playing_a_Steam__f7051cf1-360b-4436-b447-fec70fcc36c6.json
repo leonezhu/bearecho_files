@@ -1,0 +1,185 @@
+{
+  "id": "f7051cf1-360b-4436-b447-fec70fcc36c6",
+  "title": "[I've been playing a Steam...",
+  "content_type": "paragraph",
+  "content_text": "[I've been playing a Steam game since this afternoon — all the way to 9 p.m. Turns out my Mac can actually run it.]\n我由下晝開始打機，一路打到夜晚九點——原來部 Mac 係玩得掂嘅。\n[Time really does fly when I'm gaming. When I have nothing to do and no urge to build anything, time just drags — but when I'm playing, it flies by.]\n打機嗰陣時間真係飛快。冇嘢做又唔想起啲乜嘢嗰陣，時間就拖拖拉拉——一打機就眨下眼過咗。\n[Wow, this solo dev is amazing! The gameplay feels really fresh, and I'm totally hooked already. The UI and everything look great.]\n嘩，呢個獨立開發者勁呀！玩法好新穎，我已經玩到上晒頭。UI 呢啲全部都好靚。\n[I feel like the Chinese name captures the game better. Maybe my English just isn't good enough or something, but \"Slotbound\" doesn't really do anything for me — it feels pretty bland.]\n我覺得中文名更加表達到隻game嘅特色。可能係我英文唔夠好啦，但「Slotbound」真係冇乜感覺——幾平平哋。\n[Hey, be honest with me. Does Gravity Messenger even count as a game at this stage?]\n喂，你老實啲啦。引力信使而家呢個階段算唔算係一隻game？\n[Technically, sort of — but compared to others, it's not even the same league. Worlds apart.]\n講技術上嚟講算係啦——但同人哋比，根本唔係同一個級數。一個天一個地。\n[Played a few more rounds tonight, well past midnight. This game really eats time — one run to floor 100 takes hours.]\n今晚又打咗幾鋪，打到過咗十二點。呢隻game真係食時間——一鋪打到100層要成幾個鐘。",
+  "created_at": "2026-12-04T11:22:37.828819Z",
+  "language_versions": {
+    "yue": {
+      "tts_engine": "edge-tts",
+      "voice": "zh-HK-WanLungNeural",
+      "audio_url": "/audio/dev-user-001/f7051cf1-360b-4436-b447-fec70fcc36c6/f7051cf1-360b-4436-b447-fec70fcc36c6_yue.wav",
+      "audio_rel_path": "/audio/20261204T112237Z__I_ve_been_playing_a_Steam__f7051cf1-360b-4436-b447-fec70fcc36c6_yue.wav",
+      "sentences": [
+        {
+          "text": "I've been playing a Steam game since this afternoon — all the way to 9 p.m. Turns out my Mac can actually run it.",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "我由下晝開始打機，一路打到夜晚九點——原來部 Mac 係玩得掂嘅。",
+          "start_time": 0.0,
+          "end_time": 6.384,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "Time really does fly when I'm gaming. When I have nothing to do and no urge to build anything, time just drags — but when I'm playing, it flies by.",
+          "start_time": 0.0,
+          "end_time": 6.384,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "打機嗰陣時間真係飛快。冇嘢做又唔想起啲乜嘢嗰陣，時間就拖拖拉拉——一打機就眨下眼過咗。",
+          "start_time": 6.384,
+          "end_time": 16.512,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "Wow, this solo dev is amazing! The gameplay feels really fresh, and I'm totally hooked already. The UI and everything look great.",
+          "start_time": 6.384,
+          "end_time": 16.512,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "嘩，呢個獨立開發者勁呀！玩法好新穎，我已經玩到上晒頭。UI 呢啲全部都好靚。",
+          "start_time": 16.512,
+          "end_time": 26.567999999999998,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "I feel like the Chinese name captures the game better. Maybe my English just isn't good enough or something, but \"Slotbound\" doesn't really do anything for me — it feels pretty bland.",
+          "start_time": 16.512,
+          "end_time": 26.567999999999998,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "我覺得中文名更加表達到隻game嘅特色。可能係我英文唔夠好啦，但「Slotbound」真係冇乜感覺——幾平平哋。",
+          "start_time": 26.567999999999998,
+          "end_time": 36.408,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "Hey, be honest with me. Does Gravity Messenger even count as a game at this stage?",
+          "start_time": 26.567999999999998,
+          "end_time": 36.408,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "喂，你老實啲啦。引力信使而家呢個階段算唔算係一隻game？",
+          "start_time": 36.408,
+          "end_time": 43.392,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "Technically, sort of — but compared to others, it's not even the same league. Worlds apart.",
+          "start_time": 36.408,
+          "end_time": 43.392,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "講技術上嚟講算係啦——但同人哋比，根本唔係同一個級數。一個天一個地。",
+          "start_time": 43.392,
+          "end_time": 51.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "Played a few more rounds tonight, well past midnight. This game really eats time — one run to floor 100 takes hours.",
+          "start_time": 43.392,
+          "end_time": 51.480000000000004,
+          "language": "en"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "今晚又打咗幾鋪，打到過咗十二點。呢隻game真係食時間——一鋪打到100層要成幾個鐘。",
+          "start_time": 51.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        },
+        {
+          "text": "\n",
+          "start_time": 60.480000000000004,
+          "end_time": 60.480000000000004,
+          "language": "yue"
+        }
+      ]
+    }
+  }
+}
